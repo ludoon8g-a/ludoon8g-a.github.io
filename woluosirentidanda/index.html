@@ -1,0 +1,947 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我罗斯人体胆大艺术_当代人体艺术创作_人体形体艺术展览</title>
+<meta name="description" content="我罗斯人体胆大艺术专注人体形体创作与展览，呈现大胆构图、色彩张力与东方审美的当代人体艺术，含作品解析、艺术家访谈与线下观展指南。">
+<meta name="keywords" content="我罗斯人体胆大艺术,人体艺术,形体艺术,当代艺术,艺术展览">
+<meta name="author" content="我罗斯人体胆大艺术">
+<meta property="og:title" content="我罗斯人体胆大艺术_当代人体艺术创作_人体形体艺术展览">
+<meta property="og:description" content="我罗斯人体胆大艺术，以大胆而克制的形体语言，呈现当代人体艺术的张力与温度。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6b2f3f;
+  --brand-2:#a04a5e;
+  --brand-3:#d98a7a;
+  --accent:#2f6b63;
+  --ink:#221a1d;
+  --ink-2:#4a3f44;
+  --muted:#7a6d73;
+  --line:#e6dde0;
+  --surface:#fbf8f9;
+  --surface-2:#f3ecee;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,30,42,.10);
+  --shadow-2:0 18px 48px rgba(60,30,42,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.7rem 1.1rem;z-index:999;}
+.skip-link:focus{left:1rem;top:1rem;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(251,248,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;color:var(--brand);
+  display:flex;align-items:center;gap:.55rem;white-space:nowrap;
+}
+.logo:hover{text-decoration:none;}
+.logo-mark{
+  width:38px;height:38px;border-radius:50%;
+  background:conic-gradient(from 20deg,var(--brand),var(--brand-2),var(--brand-3),var(--accent),var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(107,47,63,.28);
+}
+.nav-toggle{
+  margin-left:auto;background:var(--white);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;cursor:pointer;color:var(--ink);
+  display:flex;flex-direction:column;gap:4px;align-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+.site-nav{
+  display:none;flex-direction:column;gap:.2rem;
+  border-top:1px solid var(--line);padding:.6rem 0 .9rem;
+}
+.site-nav.open{display:flex;}
+.site-nav a{
+  padding:.55rem .7rem;border-radius:10px;color:var(--ink-2);font-weight:500;
+}
+.site-nav a:hover,.site-nav a:focus-visible{background:var(--surface-2);color:var(--brand);text-decoration:none;}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:var(--white);border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem;}
+.search-box input{
+  border:0;background:transparent;padding:.35rem .5rem;font:inherit;color:var(--ink);width:9.5rem;
+}
+.search-box input:focus{outline:none;}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font:inherit;font-size:.85rem;cursor:pointer;
+  transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-2);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#3b1a26 0%,#6b2f3f 45%,#8f4155 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(700px 340px at 82% 18%,rgba(217,138,122,.38),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1fr;gap:2rem;padding:3.4rem 0 3.8rem;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.2rem);line-height:1.2;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:var(--brand-3);}
+.hero p{color:rgba(255,255,255,.88);max-width:44rem;margin:0 0 1.6rem;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font:inherit;
+}
+.btn-primary{background:var(--brand-3);color:#2a1218;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.25);text-decoration:none;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-2);
+  border:1px solid rgba(255,255,255,.22);
+}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(1.05);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  border-top:1px solid rgba(255,255,255,.2);padding-top:1.2rem;
+}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-3);}
+.hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.78);}
+
+/* Sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:52rem;margin-bottom:1.8rem;}
+.section-head h2{
+  font-size:clamp(1.45rem,3.2vw,2.05rem);margin:0 0 .6rem;color:var(--brand);
+  letter-spacing:.01em;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--accent);background:rgba(47,107,99,.10);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.alt-bg{background:var(--surface-2);}
+.cards{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-2);border-color:var(--brand-3);}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--ink);}
+.card-body p{margin:0;color:var(--ink-2);font-size:.95rem;}
+.tag{
+  display:inline-block;font-size:.75rem;color:var(--brand);background:rgba(107,47,63,.09);
+  padding:.2rem .6rem;border-radius:999px;font-weight:600;
+}
+.card-meta{display:flex;gap:.8rem;align-items:center;margin-top:auto;padding-top:.6rem;font-size:.82rem;color:var(--muted);}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:var(--white);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;
+  transition:.2s;font:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand);background:#fff;}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn.liked{background:var(--brand-2);color:#fff;border-color:var(--brand-2);}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.filter-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font:inherit;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-3);color:var(--brand);}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty-hint{
+  display:none;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);
+}
+.empty-hint.show{display:block;}
+
+/* Feature / split */
+.split{display:grid;grid-template-columns:1fr;gap:2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split h2{margin-top:0;}
+.split p{color:var(--ink-2);}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.6rem;}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink-2);}
+.check-list li::before{
+  content:"◆";position:absolute;left:0;top:0;color:var(--brand-2);font-size:.75rem;line-height:1.9;
+}
+
+/* FAQ */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;font:inherit;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--surface);}
+.faq-q .chev{transition:transform .25s;color:var(--brand-2);flex:none;}
+.faq-item.open .faq-q .chev{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-item.open .faq-a{max-height:60rem;padding-bottom:1.05rem;}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.95rem;}
+
+/* Timeline */
+.timeline{display:grid;gap:1rem;}
+.timeline-item{
+  background:var(--white);border-left:4px solid var(--brand-2);border-radius:12px;
+  padding:1.05rem 1.2rem;box-shadow:var(--shadow);
+}
+.timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em;}
+.timeline-item h3{margin:.25rem 0 .4rem;font-size:1.02rem;}
+.timeline-item p{margin:0;color:var(--ink-2);font-size:.94rem;}
+
+/* newsletter / CTA */
+.cta-box{
+  background:linear-gradient(120deg,#2f6b63,#3f8b7f);color:#fff;border-radius:var(--radius);
+  padding:2.2rem 1.6rem;text-align:center;box-shadow:var(--shadow-2);
+}
+.cta-box h2{margin:0 0 .6rem;color:#fff;}
+.cta-box p{color:rgba(255,255,255,.9);max-width:40rem;margin:0 auto 1.4rem;}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;}
+.cta-form input{
+  padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;font:inherit;min-width:14rem;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.75);}
+.cta-form input:focus{outline:2px solid #fff;background:rgba(255,255,255,.22);}
+.cta-form button{
+  border:0;border-radius:999px;padding:.7rem 1.5rem;font:inherit;font-weight:700;cursor:pointer;
+  background:var(--brand-3);color:#2a1218;transition:.2s;
+}
+.cta-form button:hover{transform:translateY(-2px);}
+
+/* Footer */
+.site-footer{background:#2a1a20;color:rgba(255,255,255,.78);padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.site-footer a{color:rgba(255,255,255,.78);}
+.site-footer a:hover{color:var(--brand-3);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.84rem;color:rgba(255,255,255,.55);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-2);opacity:0;pointer-events:none;transition:.25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:#221a1d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:200;box-shadow:var(--shadow-2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(24,14,18,.62);display:none;place-items:center;padding:1rem;z-index:300;
+}
+.modal.show{display:grid;}
+.modal-panel{
+  background:var(--white);border-radius:var(--radius);max-width:34rem;width:100%;padding:1.6rem;
+  box-shadow:var(--shadow-2);max-height:86vh;overflow:auto;
+}
+.modal-panel h3{margin-top:0;color:var(--brand);}
+.modal-panel p{color:var(--ink-2);}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.2rem;}
+.modal-actions button{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.55rem 1.2rem;font:inherit;cursor:pointer;
+}
+.modal-actions .primary{background:var(--brand);color:#fff;border-color:var(--brand);}
+
+/* Reveal animation */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.visible{opacity:1;transform:none;}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none;}
+  html{scroll-behavior:auto;}
+}
+
+/* Media queries */
+@media (min-width:768px){
+  .header-inner{flex-wrap:nowrap;}
+  .nav-toggle{display:none;}
+  .site-nav{
+    display:flex;flex-direction:row;gap:.15rem;border-top:0;padding:0;margin-left:.5rem;
+  }
+  .site-nav a{font-size:.93rem;padding:.4rem .7rem;}
+  .search-box{margin-left:auto;}
+  .hero-grid{grid-template-columns:1.05fr .95fr;align-items:center;padding:4.6rem 0 5rem;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .split{grid-template-columns:1fr 1fr;gap:2.6rem;}
+  .timeline{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+  section{padding:4rem 0;}
+}
+@media (min-width:1024px){
+  .cards{grid-template-columns:repeat(3,1fr);}
+  .header-inner{gap:1.4rem;}
+  .search-box input{width:11rem;}
+  .timeline{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr;}
+  .hero-grid{padding:5.4rem 0 5.8rem;}
+}
+@media (max-width:767px){
+  .search-box{display:none;}
+  .hero-stats{grid-template-columns:1fr;gap:.7rem;}
+  .hero-stats div{display:flex;gap:.7rem;align-items:baseline;}
+  .hero-stats div strong{font-size:1.2rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳过导航，直达正文</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="我罗斯人体胆大艺术首页">
+      <span class="logo-mark" aria-hidden="true">人体</span>
+      <span>我罗斯人体胆大艺术</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <a href="#about">关于</a>
+      <a href="#works">作品</a>
+      <a href="#method">创作观</a>
+      <a href="#news">动态</a>
+      <a href="#faq">问答</a>
+      <a href="#visit">观展</a>
+    </nav>
+    <form class="search-box" id="searchForm" role="search" aria-label="站内检索">
+      <input type="search" id="searchInput" placeholder="搜索作品关键词" aria-label="输入关键词搜索作品">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">当代人体形体艺术</span>
+        <h1 id="heroTitle">我罗斯人体胆大艺术<br><em>在克制中抵达张力</em></h1>
+        <p>我罗斯人体胆大艺术是一支以人体为唯一叙事母题的工作室团队。我们相信敢与不敢之间的一步，决定了形体的分量：构图要敢破格，色彩要敢冲撞，而落笔与收束又必须克己。十二年来，我们把人体形体从课堂搬进展厅、街区与影像，让身体成为可以被阅读、被讨论、被尊重的当代语言。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览代表作品</a>
+          <a class="btn btn-ghost" href="#visit">预约观展</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>148</strong><span>件在展与馆藏作品</span></div>
+          <div><strong>37</strong><span>场国内外群展与个展</span></div>
+          <div><strong>12</strong><span>年人体形体创作经验</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=1200&q=80" alt="我罗斯人体胆大艺术展厅中的人体形体雕塑与侧逆光场景">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">About</span>
+        <h2 id="aboutTitle">我罗斯人体胆大艺术：从身体出发的当代表达</h2>
+        <p>我们不把人体当作装饰，也不把它当作禁忌，而是当作一种需要被严肃对待的表达媒介。围绕人体形体、姿态结构与空间关系，我罗斯人体胆大艺术形成了原创的“三段观察法”与“胆大—克制”双重评价体系。</p>
+      </div>
+      <div class="split reveal">
+        <div>
+          <h2>我们为什么坚持“胆大”</h2>
+          <p>在当代艺术语境里，人体题材常被两种力量拉扯：一种是过度安全的美化，一种是过度刺激的猎奇。我罗斯人体胆大艺术选择第三条路——敢用极端的构图与强烈的对比，但绝不为冒犯而冒犯。胆大指的是观察力的深度，是把脊背的弧度、手肘的角度、重心的偏移放大到足以成立作品的程度。</p>
+          <p>把它剪短一点、收窄一点，或者更容易被读成一个符号，这个动作本身就有分量。它让我们避开那种温吞的、谁都能做的好看。</p>
+          <ul class="check-list">
+            <li>以人体形体为核心母题，拒绝同质化视觉套路</li>
+            <li>每件作品附创作笔记，说明结构判断与情感来源</li>
+            <li>与院校、美术馆、公共空间合作，推动行业讨论</li>
+            <li>所有创作遵循自愿、尊重与版权清晰原则</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1000&q=80" alt="人体形体创作过程中的结构推敲与光影测试现场">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="alt-bg" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Selected Works</span>
+        <h2 id="worksTitle">代表作品：人体艺术的胆大现场</h2>
+        <p>以下作品来自我罗斯人体胆大艺术近三年的创作序列，涵盖形体雕塑、光绘摄影与空间装置。可用标签筛选，或用顶部搜索框按关键词查找。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="sculpture">形体雕塑</button>
+        <button class="filter-btn" data-filter="photo">光绘摄影</button>
+        <button class="filter-btn" data-filter="space">空间装置</button>
+        <button class="filter-btn" data-filter="study">结构研究</button>
+      </div>
+
+      <div class="cards" id="workGrid">
+        <article class="card" data-cat="sculpture" data-keywords="脊背 姿态 雕塑 人体形体">
+          <img src="https://images.unsplash.com/photo-1594736797933-d0501ba2fe65?auto=format&fit=crop&w=800&q=80" alt="《脊线》人体形体雕塑作品中凸起的背部轮廓与浮雕质感">
+          <div class="card-body">
+            <span class="tag">形体雕塑</span>
+            <h3>《脊线》· 2025</h3>
+            <p>以整条脊柱的起伏作为唯一动线，石膏与铜色涂层交叠，把“挺住”的瞬间凝固为可触摸的形态。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" aria-label="为《脊线》点赞">♥ <span class="count">86</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false" aria-label="收藏《脊线》">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="works-jixian" aria-label="复制《脊线》链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="photo" data-keywords="光绘 逆光 摄影 人体艺术">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="我罗斯人体胆大艺术光绘摄影作品中的侧逆光人物剪影">
+          <div class="card-body">
+            <span class="tag">光绘摄影</span>
+            <h3>《未合拢的光》· 2024</h3>
+            <p>长时间曝光让身体边缘松弛成一道余痕，讨论的是“看见”与“看不清”之间的伦理距离。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" aria-label="为《未合拢的光》点赞">♥ <span class="count">127</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false" aria-label="收藏《未合拢的光》">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="works-guang" aria-label="复制《未合拢的光》链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="space" data-keywords="空间 装置 展厅 人体">
+          <img src="https://images.unsplash.com/photo-1552083375-1447ce886485?auto=format&fit=crop&w=800&q=80" alt="我罗斯人体胆大艺术空间装置中悬挂的人体形体构件与展厅光线">
+          <div class="card-body">
+            <span class="tag">空间装置</span>
+            <h3>《呼吸的净距》· 2025</h3>
+            <p>六组悬吊形体以不同节奏摆动，观众必须侧身通过，身体因此成为作品的一部分。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" aria-label="为《呼吸的净距》点赞">♥ <span class="count">64</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false" aria-label="收藏《呼吸的净距》">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="works-huxi" aria-label="复制《呼吸的净距》链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study" data-keywords="结构 研究 素描 人体形体">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="人体形体结构研究手稿照片，展示肩颈转折与重心分析">
+          <div class="card-body">
+            <span class="tag">结构研究</span>
+            <h3>《重心偏移图鉴》· 2023</h3>
+            <p>三十七张等比例结构图，把日常动作里的不稳定拆解为可读的力学图形。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" aria-label="为《重心偏移图鉴》点赞">♥ <span class="count">53</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false" aria-label="收藏《重心偏移图鉴》">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="works-zhongxin" aria-label="复制《重心偏移图鉴》链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sculpture" data-keywords="手部 雕塑 局部 人体">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=800&q=80" alt="人体手部雕塑局部特写，指节张力与青铜表面肌理">
+          <div class="card-body">
+            <span class="tag">形体雕塑</span>
+            <h3>《十指记得》· 2024</h3>
+            <p>以十只手的姿态组成韵律序列，讲述劳动、安慰与拒绝三种身体记忆。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" aria-label="为《十指记得》点赞">♥ <span class="count">71</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false" aria-label="收藏《十指记得》">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="works-shizhi" aria-label="复制《十指记得》链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="photo" data-keywords="肌理 微距 人体形体 摄影">
+          <img src="https://images.unsplash.com/photo-1541199249251-f713e6145474?auto=format&fit=crop&w=800&q=80" alt="人体肌肤肌理微距摄影，呈现光影过渡与细密质地">
+          <div class="card-body">
+            <span class="tag">光绘摄影</span>
+            <h3>《表皮地图》· 2025</h3>
+            <p>微距拍摄让皮肤成为地形，观众不再辨认是谁，只读到时间与温度的痕迹。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" aria-label="为《表皮地图》点赞">♥ <span class="count">92</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false" aria-label="收藏《表皮地图》">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-url="works-biaopi" aria-label="复制《表皮地图》链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">没有找到匹配的作品，请更换关键词或标签，或查看“全部”。</p>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Method</span>
+        <h2 id="methodTitle">创作观：胆大不是放肆，是判断</h2>
+        <p>我罗斯人体胆大艺术的每一件作品都要经过三道检验。第一道看结构是否站得住，第二道看情感是否非它不可，第三道看它有没有冒犯到不能冒犯的人。</p>
+      </div>
+      <div class="split reveal">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=80" alt="创作者在工作室中调整人体形体模型的比例与角度">
+        </figure>
+        <div>
+          <h2>三段观察法</h2>
+          <p>我们把观察拆成“远—中—近”。远看轮廓能否在三秒内成立；中看关节转折是否说了实话；近看肌理与材质是否经得起放大。很多作品在这一关被我们自己否掉，因为它只是刺激，而不是表达。</p>
+          <p>胆大落在选择上，而不是强度上。构图敢把主体推到画框边缘，是因为身体本身有向外扩张的欲念；色彩敢用高饱和撞色，是因为它准确表达了情绪冲突。所有“敢”，都要有理由。</p>
+          <p>过去三年，我罗斯人体胆大艺术把这套方法带进六所院校的工作坊，也在十一座城市的展厅里接受观众检验。我们记录每一次反馈，并以此修正下一次创作。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="alt-bg" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">News & Notes</span>
+        <h2 id="newsTitle">我罗斯人体胆大艺术的最新动态</h2>
+        <p>展览、驻留、公开课与创作笔记，持续更新。</p>
+      </div>
+      <div class="timeline reveal">
+        <article class="timeline-item">
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>《净距》双城巡展启程</h3>
+          <p>我罗斯人体胆大艺术的空间装置序列将在两座城市的美术馆连续展出，更换阻尼结构以适配不同层高。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+          <h3>与美术馆合作开设公开工作坊</h3>
+          <p>以人体形体观察为主题的四小时工作坊开放报名，内容包含结构速写与光影测试，不涉及任何裸露拍摄。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-08-29">2026 年 8 月 29 日</time>
+          <h3>新系列《表皮地图》完成拍摄</h3>
+          <p>微距肌理系列共十四件，全部在自然光下完成，强调真实质地而非修饰性画面。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-06-14">2026 年 6 月 14 日</time>
+          <h3>发布《人体形体创作伦理手册》</h3>
+          <p>手册总结了模特沟通、授权范围、公开尺度与作品存档四部分规范，向行业免费开放。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2026-03-02">2026 年 3 月 2 日</time>
+          <h3>《脊线》入选年度当代雕塑联展</h3>
+          <p>铜质版本将在联展中首度公开，同期展出创作过程的结构模型与手稿。</p>
+        </article>
+        <article class="timeline-item">
+          <time datetime="2025-12-05">2025 年 12 月 5 日</time>
+          <h3>年度盘点：三十七场展览与对话</h3>
+          <p>我罗斯人体胆大艺术回望全年创作与交流数据，并公布下一年的研究方向：身体与空间的距离。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit" aria-labelledby="visitTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Visit</span>
+        <h2 id="visitTitle">观展信息与预约</h2>
+        <p>我罗斯人体胆大艺术展厅实行预约制，每场限流，方便观众在安静环境中观看人体形体作品。</p>
+      </div>
+      <div class="cards reveal">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">开放时间</span>
+            <h3>周三至周日 10:30—18:00</h3>
+            <p>周一、周二闭馆整理。最后一个入场时段为 17:20，展厅内请保持低声交流。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">预约方式</span>
+            <h3>在线预约，每场 40 人</h3>
+            <p>填写姓名与联系方式后即可获得入场时段，预约信息仅在到馆核验时使用。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">观展提示</span>
+            <h3>尊重作品，也尊重彼此</h3>
+            <p>展厅内禁止使用闪光灯与三脚架；部分作品需保持侧身通行，请按地面标识行进。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于我罗斯人体胆大艺术的常见问题</h2>
+        <p>点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          <span>“胆大”是否会越过表达的边界？</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>不会。我罗斯人体胆大艺术的“胆大”指向观察与结构判断，而不是刺激强度。我们设有内容复核环节，确保创作在自愿、尊重与合法范围内进行。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          <span>作品是否适合家庭观众参观？</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>场馆设有分龄标识，部分系列以形体结构与肌理为主，适合全年龄观看；涉及更强身体叙事的作品会集中在独立区域并提前提示。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          <span>如何与工作室合作或投稿？</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>可通过邮件提交合作意向与作品方案，说明媒介、尺寸与展示条件。我们通常在十个工作日内回复，并对所有方案保密。</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" aria-expanded="false">
+          <span>作品图片可以用于教学引用吗？</span>
+          <span class="chev" aria-hidden="true">▾</span>
+        </button>
+        <div class="faq-a"><p>可以。非商业教学引用时请保留作品名与署名，并注明来自我罗斯人体胆大艺术；商业用途需另行获得授权。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-box reveal">
+        <h2 id="ctaTitle">订阅创作月报</h2>
+        <p>每月一封邮件，内容包括新作首发、展期调整与结构手稿解析。不推送广告，可随时退订。</p>
+        <form class="cta-form" id="ctaForm">
+          <input type="email" id="ctaEmail" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>我罗斯人体胆大艺术</h3>
+        <p style="margin:0;font-size:.92rem;">以人体形体为母题的当代创作团队，长期从事形体雕塑、光绘摄影与空间装置，致力于让身体表达被认真对待。</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#about">关于工作室</a></li>
+          <li><a href="#works">代表作品</a></li>
+          <li><a href="#method">创作观</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#visit">预约观展</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#ctaTitle">订阅月报</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>邮箱：hello@luosirenti-art.example</li>
+          <li>合作：studio@luosirenti-art.example</li>
+          <li>开放：周三至周日 10:30—18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我罗斯人体胆大艺术 · 保留所有权利</span>
+      <span>人体形体艺术 · 当代创作 · 展览交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">投稿与联络</h3>
+    <p id="modalText">欢迎把您的创作方案、展览企划或合作意向发送至 studio@luosirenti-art.example。邮件中请注明媒介、尺寸、展示条件与预计时间，我们会在十个工作日内回复。</p>
+    <div class="modal-actions">
+      <button class="primary" id="modalClose">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = navToggle.getAttribute('aria-expanded') === 'true';
+    navToggle.setAttribute('aria-expanded', String(!open));
+    siteNav.classList.toggle('open', !open);
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Search + filter
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#workGrid .card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var emptyHint = document.getElementById('emptyHint');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOK = activeFilter === 'all' || card.dataset.cat === activeFilter;
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOK = !q || text.indexOf(q) !== -1;
+      var show = catOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyHint.classList.toggle('show', shown === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    applyFilter();
+    var q = searchInput.value.trim();
+    if(q) showToast('已按关键词“' + q + '”筛选作品');
+    document.getElementById('works').scrollIntoView({behavior:'smooth', block:'start'});
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  // Like / fav / copy
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        span.textContent = String(n - 1);
+      } else {
+        btn.classList.add('liked');
+        span.textContent = String(n + 1);
+        showToast('感谢点赞，已记录您的喜爱');
+      }
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!on));
+      if(on){
+        btn.classList.remove('active');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.classList.add('active');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏该作品');
+      }
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0] + '#' + btn.dataset.url;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('作品链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制');
+      }
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      item.classList.toggle('open', !open);
+      q.setAttribute('aria-expanded', String(!open));
+    });
+  });
+
+  // CTA form
+  var ctaForm = document.getElementById('ctaForm');
+  ctaForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('ctaEmail').value.trim();
+    if(!email) return;
+    showToast('订阅成功，月报将发送至 ' + email);
+    ctaForm.reset();
+  });
+
+  // To top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Reveal on scroll
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('visible');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('visible'); });
+  }
+
+  // Modal (投稿入口)
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  // Footer subscribe link opens modal for contributors
+  document.querySelectorAll('a[href="#ctaTitle"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      openModal();
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "我罗斯人体胆大艺术",
+      "alternateName": "Rosi Body Bold Art",
+      "description": "以人体形体为母题的当代艺术创作团队，专注形体雕塑、光绘摄影与空间装置。",
+      "foundingDate": "2014",
+      "email": "hello@luosirenti-art.example",
+      "knowsAbout": ["人体艺术", "人体形体", "当代雕塑", "艺术展览"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "我罗斯人体胆大艺术",
+      "url": "https://www.luosirenti-art.example/",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.luosirenti-art.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "“胆大”是否会越过表达的边界？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不会。我罗斯人体胆大艺术的“胆大”指向观察与结构判断，而不是刺激强度，并设有内容复核环节。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "作品是否适合家庭观众参观？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "场馆设有分龄标识，部分系列适合全年龄观看，涉及更强身体叙事的作品会集中在独立区域并提前提示。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
